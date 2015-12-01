@@ -18,6 +18,7 @@ Welcome to the ticket_sales wiki!
 `rails g scaffold Reservation event:references name tel`
 
 
+
 ## モデル名、フィールド名
 
 ## 国際化
