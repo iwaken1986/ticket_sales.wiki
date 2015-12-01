@@ -17,7 +17,7 @@ Welcome to the ticket_sales wiki!
 
 `gem 'thin'`
 
-`gem 'material-design-rails'`
+`gem 'material_design_lite-rails'`
 ## css
 
 ## データベース設計
