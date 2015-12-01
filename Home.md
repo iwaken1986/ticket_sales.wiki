@@ -12,7 +12,9 @@ Welcome to the ticket_sales wiki!
 ## css
 
 ## データベース設計
+
 `rails g scaffold Event date:datetime name ticket_count:integer`
+
 `rails g scaffold Reservation event:references name tel`
 
 ## モデル名、フィールド名
