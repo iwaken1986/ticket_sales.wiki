@@ -28,4 +28,4 @@ Welcome to the ticket_sales wiki!
 ## モデル名、フィールド名
 
 ## 国際化
-　今回は対応しない。
+　今回は対応しない。日本語対応のみ
