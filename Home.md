@@ -21,7 +21,7 @@ Welcome to the ticket_sales wiki!
 
 ## データベース設計
 
-`rails g scaffold Event date:datetime name large_category small_category ticket_count:integer`
+`rails g scaffold Event date:datetime name category ticket_count:integer`
 
 `rails g scaffold Reservation event:references name tel`
 
