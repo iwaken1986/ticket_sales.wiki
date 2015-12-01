@@ -7,7 +7,13 @@ Welcome to the ticket_sales wiki!
 * 面白い機能を１つ以上追加
 
 ## gem
- * i18n_generators
+
+`
+gem 'annotate'
+gem 'simplecov'
+gem 'i18n_generators'
+gem 'thin'
+`
 
 ## css
 
