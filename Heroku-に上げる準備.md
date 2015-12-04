@@ -28,7 +28,7 @@ bin/setup
 ### ブランチをHerokuにpushする際
 
 ```
-git push heroku [ブランチ番号]:master —force
+git push heroku [ブランチ番号]:master --force
 ```
 参考
 http://kayakuguri.github.io/blog/2014/07/02/heroku-staging/
