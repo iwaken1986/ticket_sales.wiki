@@ -1,0 +1,27 @@
+## bin フォルダ内のマジックコメントからrubyバージョンを削除
+
+```
+(-) #!/usr/bin/env ruby2.2
+(+) #!/usr/bin/env ruby
+```
+
+bin/bundle
+bin/rails
+bin/rake
+bin/setup
+
+## Gemfile 修正
+
+```
+(-) gem 'sqlite3'
+
+(+) group :development, :test do
+(+)   gem 'sqlite3'
+(+) end
+(+)
+(+)
+
+```
+
+
+
