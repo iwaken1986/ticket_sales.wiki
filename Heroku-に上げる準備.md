@@ -6,9 +6,13 @@
 ```
 
 bin/bundle
+
 bin/rails
+
 bin/rake
+
 bin/setup
+
 
 ## Gemfile 修正
 
